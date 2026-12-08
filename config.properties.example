@@ -1,0 +1,10 @@
+# Copie este archivo como config.properties y ajuste sus datos (config.properties NO se sube a GitHub).
+db.url=jdbc:mysql://localhost:3306/sakila?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.user=root
+db.password=CAMBIAR_AQUI
+# Máximo de filas por listado en consola
+max.rows=500
+# Mora por día de atraso usada en el Aging de cuentas por cobrar
+late.fee.per.day=1.00
+# Carpeta de exportación CSV / JSON
+export.dir=exports

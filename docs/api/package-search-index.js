@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"com.sakila"},{"l":"com.sakila.controllers"},{"l":"com.sakila.data"},{"l":"com.sakila.models"},{"l":"com.sakila.reports"},{"l":"com.sakila.util"},{"l":"com.sakila.views"}];updateSearchResults();

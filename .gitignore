@@ -1,0 +1,9 @@
+config.properties
+out/
+bin/
+dist/*.class
+exports/
+.settings/
+.classpath
+.project
+*.class
