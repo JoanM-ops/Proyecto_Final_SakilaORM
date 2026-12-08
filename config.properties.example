@@ -1,6 +1,6 @@
 db.url=jdbc:mysql://localhost:3306/sakila?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
 db.user=root
-db.password=C
+db.password=TU_CONTRASEÑA
 max.rows=500
 late.fee.per.day=1.00
 export.dir=exports
